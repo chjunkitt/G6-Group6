@@ -13,3 +13,12 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Ignore IDE configuration
+.idea/
+
+# Ignore module build output
+app/build/
+
+# Ignore Windows generated files
+Thumbs.db

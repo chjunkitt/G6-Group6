@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/background">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/primary" android:orientation="vertical" android:padding="20dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Manage Reports" android:textColor="@color/white" android:textSize="26sp" android:textStyle="bold" />
+    <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/btnAdminRefresh" android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/selectableItemBackgroundBorderless" android:padding="12dp" android:src="@drawable/ic_refresh" android:scaleType="centerInside" app:tint="@color/white" android:contentDescription="Refresh reports" />
+</LinearLayout>
+<TextView android:id="@+id/tvAdminName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Admin" android:textColor="@color/primary_light" android:textSize="14sp" />
+</LinearLayout>
+<include layout="@layout/layout_my_reports_filter" />
+<Spinner android:id="@+id/spAdminBlock" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:contentDescription="Filter by block" />
+<FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/rvAdminReports" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingBottom="12dp" />
+<TextView android:id="@+id/tvAdminMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center" android:gravity="center" android:padding="24dp" android:textColor="@color/text_secondary" android:text="Loading reports..." />
+<ProgressBar android:id="@+id/adminProgress" android:layout_width="40dp" android:layout_height="40dp" android:layout_gravity="center_horizontal|top" android:layout_marginTop="24dp" />
+</FrameLayout>
+<include layout="@layout/layout_admin_bottom_navigation" /></LinearLayout>

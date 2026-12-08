@@ -1,30 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Launcher foreground for the Campus Facility Report app.
+
+    Design: a building silhouette with a warning badge overlapping its
+    upper right corner.
+
+    This vector and the legacy PNGs under mipmap-*/ are kept in sync by
+    tools/make_launcher_icons.py.
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
-                android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
-            </gradient>
-        </aapt:attr>
-    </path>
+
+    <!-- ============ ROOF CAP ============ -->
     <path
         android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:pathData="M34,32.5 L34,34.5 Q34,37 36.5,37 L71.5,37 Q74,37 74,34.5 L74,32.5 Q74,30 71.5,30 L36.5,30 Q34,30 34,32.5 Z" />
+
+    <!-- ============ BUILDING BODY ============ -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.5,37 L39.5,78.5 Q39.5,81 42,81 L66,81 Q68.5,81 68.5,78.5 L68.5,37 Z" />
+
+    <!-- ============ WINDOWS ============ -->
+    <!-- Left column, upper and lower -->
+    <path
+        android:fillColor="#173C78"
+        android:pathData="M43.2,43 L43.2,51.8 Q43.2,53 44.4,53 L47.6,53 Q48.8,53 48.8,51.8 L48.8,43 Q48.8,41.8 47.6,41.8 L44.4,41.8 Q43.2,41.8 43.2,43 Z" />
+
+    <path
+        android:fillColor="#173C78"
+        android:pathData="M43.2,60 L43.2,68.8 Q43.2,70 44.4,70 L47.6,70 Q48.8,70 48.8,68.8 L48.8,60 Q48.8,58.8 47.6,58.8 L44.4,58.8 Q43.2,58.8 43.2,60 Z" />
+
+    <!-- Right column, upper only - the lower slot is covered by the badge -->
+    <path
+        android:fillColor="#173C78"
+        android:pathData="M59.2,43 L59.2,51.8 Q59.2,53 60.4,53 L63.6,53 Q64.8,53 64.8,51.8 L64.8,43 Q64.8,41.8 63.6,41.8 L60.4,41.8 Q59.2,41.8 59.2,43 Z" />
+
+    <!-- ============ DOOR ============ -->
+    <path
+        android:fillColor="#173C78"
+        android:pathData="M50,70 L50,81 L60,81 L60,70 Q60,67.5 57.5,67.5 L52.5,67.5 Q50,67.5 50,70 Z" />
+
+    <!-- ============ WARNING BADGE ============ -->
+    <!-- White halo so the badge separates cleanly from the building -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63,56 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z" />
+
+    <!-- Amber disc -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M63,56 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z" />
+
+    <!-- Exclamation stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61.6,48.5 L64.4,48.5 L63.9,57.0 L62.1,57.0 Z" />
+
+    <!-- Exclamation dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63,61.3 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0 Z" />
+
 </vector>

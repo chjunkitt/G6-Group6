@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Quick Actions Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:layout_marginBottom="14dp"
+        android:text="Quick Actions"
+        android:textColor="@color/text_primary"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+    <!-- Report Issue Button -->
+    <LinearLayout
+        android:id="@+id/btnManageReports"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_primary_button"
+        android:foreground="?attr/selectableItemBackground"
+        android:padding="20dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_reports"
+            android:tint="@color/white"
+            android:contentDescription="@null" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage Reports"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="View and manage facility reports"
+                android:textColor="#DBEAFE"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_chevron_right"
+            android:tint="@color/white"
+            android:contentDescription="@null" />
+
+    </LinearLayout>
+
+
+<TextView android:id="@+id/tvAdminHomeError" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="@color/danger" android:visibility="gone" />
+<Button android:id="@+id/btnAdminHomeRetry" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Retry" android:visibility="gone" />
+<ProgressBar android:id="@+id/adminHomeProgress" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center" android:layout_marginTop="16dp" />
+</LinearLayout>

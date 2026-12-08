@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Attach Photos *" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvPhotoCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 / 5 Photos" android:textColor="@color/primary_blue" android:textStyle="bold" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Attach 1–5 photos. Maximum 5 MB per uploaded photo." android:textColor="@color/text_secondary" android:textSize="13sp" />
+    <LinearLayout android:id="@+id/layoutPhotoGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="12dp" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnAddAttachment" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="12dp" android:background="@drawable/bg_media_upload" android:backgroundTint="@null" android:text="+ Add Photos" android:textAllCaps="false" android:textColor="@color/primary_blue" android:textStyle="bold" />
+</LinearLayout>

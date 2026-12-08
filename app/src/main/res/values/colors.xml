@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Colours -->
+    <color name="primary">#173C78</color>
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_light">#DFEAFE</color>
+
+    <!-- Background Colours -->
+    <color name="background">#F5F7FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="border">#E2E8F0</color>
+
+    <!-- Text Colours -->
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- Report Status -->
+    <color name="pending">#D97706</color>
+    <color name="in_progress">#2563EB</color>
+    <color name="resolved">#16A34A</color>
+    <color name="danger">#DC2626</color>
+
+    <!-- Basic Colours -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

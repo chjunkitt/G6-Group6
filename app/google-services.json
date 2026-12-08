@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093378692310",
+    "project_id": "assignment-fafc4",
+    "storage_bucket": "assignment-fafc4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093378692310:android:a68f6a5c7349f4057f6577",
+        "android_client_info": {
+          "package_name": "my.edu.utar.assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnf8rDWt_7RhTt9tAL_Uj2jzBwgBuHvaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

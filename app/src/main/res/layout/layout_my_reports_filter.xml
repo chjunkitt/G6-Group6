@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="8dp">
+
+    <!-- Scrollable Filter Section -->
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/reportFilterGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:singleLine="true"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            app:chipSpacingHorizontal="8dp">
+
+            <!-- All Filter -->
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="All"
+                android:textSize="13sp"
+                android:textColor="@color/report_filter_text"
+                android:checkable="true"
+                android:checked="true"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/report_filter_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"
+                app:chipCornerRadius="24dp"
+                app:chipMinHeight="40dp"
+                app:chipStartPadding="10dp"
+                app:chipEndPadding="10dp" />
+
+            <!-- Pending Filter -->
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPending"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pending"
+                android:textSize="13sp"
+                android:textColor="@color/report_filter_text"
+                android:checkable="true"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/report_filter_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"
+                app:chipCornerRadius="24dp"
+                app:chipMinHeight="40dp"
+                app:chipStartPadding="10dp"
+                app:chipEndPadding="10dp" />
+
+            <!-- In Progress Filter -->
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipInProgress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In Progress"
+                android:textSize="13sp"
+                android:textColor="@color/report_filter_text"
+                android:checkable="true"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/report_filter_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"
+                app:chipCornerRadius="24dp"
+                app:chipMinHeight="40dp"
+                app:chipStartPadding="10dp"
+                app:chipEndPadding="10dp" />
+
+            <!-- Resolved Filter -->
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipResolved"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Resolved"
+                android:textSize="13sp"
+                android:textColor="@color/report_filter_text"
+                android:checkable="true"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/report_filter_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"
+                app:chipCornerRadius="24dp"
+                app:chipMinHeight="40dp"
+                app:chipStartPadding="10dp"
+                app:chipEndPadding="10dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipCancelled"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancelled"
+                android:textSize="13sp"
+                android:textColor="@color/report_filter_text"
+                android:checkable="true"
+                app:checkedIconVisible="false"
+                app:chipBackgroundColor="@color/report_filter_background"
+                app:chipStrokeColor="@color/border"
+                app:chipStrokeWidth="1dp"
+                app:chipCornerRadius="24dp"
+                app:chipMinHeight="40dp"
+                app:chipStartPadding="10dp"
+                app:chipEndPadding="10dp" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+    </HorizontalScrollView>
+
+    <!-- Report Count -->
+
+    <TextView
+        android:id="@+id/tvReportCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="12dp"
+        android:text="0 Reports"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

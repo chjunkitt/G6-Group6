@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:focusableInTouchMode="true">
+
+        <!-- Login Header -->
+        <include layout="@layout/layout_login_header" />
+
+        <!-- Login Form -->
+        <include layout="@layout/layout_login_form" />
+
+        <!-- Login Footer -->
+        <include layout="@layout/layout_login_footer" />
+
+    </LinearLayout>
+
+</ScrollView>
